@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página principal de EcoMarket, una tienda estática online.">
+  <title>EcoMarket | Inicio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Cabecera común con navegación para moverse entre las 4 páginas -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html">EcoMarket</a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a class="active" href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="carrito.html">Carrito</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Bloque de presentación principal -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Compra online ecológica</p>
+          <h1>Carrito de compra</h1>
+          <p class="lead">
+            En esta práctica hemos hecho una página web estática.
+            Esta simula la portada de una tienda online centrada en productos ecológicos.
+            El objetivo es mostrar una experiencia coherente entre catálogo, carrito y contacto.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="catalogo.html">Ver productos</a>
+            <a class="button button-secondary" href="carrito.html">Ir al carrito</a>
+          </div>
+        </div>
+
+        <!-- Tarjeta destacada para reforzar visualmente el tema del carrito -->
+        <article class="feature-panel">
+          <h2>Resumen rápido</h2>
+          <ul class="check-list">
+            <li>4 páginas interconectadas</li>
+            <li>Página estática</li>
+            
+          </ul>
+          <p class="mini-note">Explora el catálogo y después revisa la página de carrito para ver la simulación completa.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sección con tarjetas informativas -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Qué ofrece la web</p>
+        </div>
+        <div class="card-grid">
+          <article class="info-card">
+            <h3>Navegación sencilla</h3>
+            <p>Todas las páginas mantienen la misma cabecera, el mismo pie y una estética coherente para mejorar la usabilidad.</p>
+          </article>
+          <article class="info-card">
+            <h3>Diseño responsive</h3>
+            <p>La maqueta se adapta a móvil y escritorio usando CSS Grid, Flexbox y una media query para reorganizar el contenido.</p>
+          </article>
+          <article class="info-card">
+            <h3>Contenido variado</h3>
+            <p>Se combinan títulos, párrafos, imágenes, tabla, vídeo incrustado y formularios.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Productos destacados de ejemplo -->
+    <section class="section alt-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Selección destacada</p>
+          <h2>Productos pensados para el carrito</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80" alt="Cesta con frutas y verduras frescas">
+            <div class="product-content">
+              <h3>Cesta ecológica</h3>
+              <p>Un lote semanal de frutas y verduras con precio cerrado y entrega programada.</p>
+              <span class="price">24,90 €</span>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="https://www.sublimet.com/14117-thickbox_default/botella-agua-acero-inoxidable-350-ml-sublimacion.jpg" alt="Botella reutilizable sobre una mesa">
+            <div class="product-content">
+              <h3>Botella reutilizable</h3>
+              <p>Mantiene bebidas frías o calientes durante todo el día.</p>
+              <span class="price">14,50 €</span>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="https://slowfashionnext.com/wp-content/uploads/2024/10/Productos-ecologicos.jpg" alt="Caja de cosmética natural con jabón y crema">
+            <div class="product-content">
+              <h3>Pack natural</h3>
+              <p>Jabón, crema y cepillo de bambú para una rutina de cuidado sostenible.</p>
+              <span class="price">19,95 €</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multimedia: imagen + vídeo incrustado -->
+    <section class="section">
+      <div class="container media-grid">
+        <div>
+          <p class="eyebrow">Multimedia</p>
+          <h2>Presentación visual de la experiencia de compra</h2>
+        
+        </div>
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/C9O7THqqTnU"
+            title="Video de presentación de EcoMarket"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie común para reforzar la identidad visual -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>EcoMarket</h2>
+        <p>Práctica 4: una tienda online estática con carrito de compra.</p>
+      </div>
+      <div>
+        <p><strong>Enlaces rápidos</strong></p>
+        <p><a href="catalogo.html">Catálogo</a> | <a href="carrito.html">Carrito</a> | <a href="contacto.html">Contacto</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

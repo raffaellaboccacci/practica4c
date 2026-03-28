@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de productos de EcoMarket.">
+  <title>EcoMarket | Catálogo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html">EcoMarket</a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a class="active" href="catalogo.html">Catálogo</a>
+        <a href="carrito.html">Carrito</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">Catálogo</p>
+        <h1>Nuestros productos más vendidos</h1>
+        <p class="lead">Aquí se simula la página interior donde el usuario consulta el inventario antes de añadir artículos al carrito.</p>
+      </div>
+    </section>
+
+    <!-- Tarjetas de producto con información breve -->
+    <section class="section">
+      <div class="container product-grid">
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?auto=format&fit=crop&w=900&q=80" alt="Set de limpieza ecológica">
+          <div class="product-content">
+            <h2>Kit limpieza eco</h2>
+            <p>Incluye jabón natural, cepillo reutilizable y spray multiusos sin plásticos innecesarios.</p>
+            <span class="price">18,40 €</span>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="Bolsa con café en grano">
+          <div class="product-content">
+            <h2>Café de comercio justo</h2>
+            <p>Paquete de 500 g con sabor intenso y origen certificado para consumidores responsables.</p>
+            <span class="price">9,90 €</span>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Mesa con accesorios de oficina minimalistas">
+          <div class="product-content">
+            <h2>Pack oficina sostenible</h2>
+            <p>Libreta reciclada, lápices de madera y soporte reutilizable para mantener un escritorio limpio.</p>
+            <span class="price">16,75 €</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tabla comparativa para cumplir el requisito de tablas HTML -->
+    <section class="section alt-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Tabla comparativa</p>
+          <h2>Resumen de precios y disponibilidad</h2>
+        </div>
+        <div class="table-wrapper">
+          <table>
+            <caption>Comparativa de productos destacados</caption>
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Categoría</th>
+                <th>Precio</th>
+                <th>Stock</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Kit limpieza eco</td>
+                <td>Hogar</td>
+                <td>18,40 €</td>
+                <td>Disponible</td>
+              </tr>
+              <tr>
+                <td>Café de comercio justo</td>
+                <td>Alimentación</td>
+                <td>9,90 €</td>
+                <td>Últimas unidades</td>
+              </tr>
+              <tr>
+                <td>Pack oficina sostenible</td>
+                <td>Oficina</td>
+                <td>16,75 €</td>
+                <td>Disponible</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="4">Los precios son orientativos y se muestran con fines académicos.</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloque semántico extra para subir el nivel de la práctica -->
+    <section class="section">
+      <div class="container split-layout">
+        <article class="info-card">
+          <h2>Ventajas de comprar aquí</h2>
+          <p>Los productos seleccionados priorizan materiales reutilizables, empaquetado reducido y una presentación clara en pantalla.</p>
+          <p>El objetivo visual es que el catálogo sea fácil de leer y anime a seguir navegando hasta el carrito.</p>
+        </article>
+        <aside class="info-card accent-card">
+          <h2>Siguiente paso</h2>
+          <p>Después de revisar la tabla, el usuario puede pasar a la simulación del carrito para ver el resumen de la compra y el formulario de envío.</p>
+          <a class="button button-primary" href="carrito.html">Continuar al carrito</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>EcoMarket</h2>
+        <p>Catálogo de ejemplo con productos, imágenes y tabla comparativa.</p>
+      </div>
+      <div>
+        <p><a href="index.html">Inicio</a> | <a href="carrito.html">Carrito</a> | <a href="contacto.html">Contacto</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

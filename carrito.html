@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resumen del carrito de compra de EcoMarket.">
+  <title>EcoMarket | Carrito</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html">EcoMarket</a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a class="active" href="carrito.html">Carrito</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-header">
+      <div class="container">
+        <p class="eyebrow">Carrito de compra</p>
+        <h1>Resumen del pedido</h1>
+        <p class="lead">Carrito de compra: muestra productos añadidos, importe total y un pequeño formulario de envío.</p>
+      </div>
+    </section>
+
+    <!-- Diseño en dos columnas: tabla + formulario -->
+    <section class="section">
+      <div class="container checkout-layout">
+        <article class="info-card">
+          <h2>Productos en el carrito</h2>
+          <div class="table-wrapper">
+            <table>
+              <caption>Resumen de la compra actual</caption>
+              <thead>
+                <tr>
+                  <th>Artículo</th>
+                  <th>Unidades</th>
+                  <th>Precio</th>
+                  <th>Subtotal</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Cesta ecológica</td>
+                  <td>1</td>
+                  <td>24,90 €</td>
+                  <td>24,90 €</td>
+                </tr>
+                <tr>
+                  <td>Botella reutilizable</td>
+                  <td>2</td>
+                  <td>14,50 €</td>
+                  <td>29,00 €</td>
+                </tr>
+                <tr>
+                  <td>Pack natural</td>
+                  <td>1</td>
+                  <td>19,95 €</td>
+                  <td>19,95 €</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="3">Total</td>
+                  <td>73,85 €</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </article>
+
+        <!-- Formulario con varios tipos de campos HTML -->
+        <article class="info-card accent-card">
+          <h2>Datos de envío</h2>
+          <form class="site-form" action="#" method="post">
+            <fieldset>
+              <legend>Completa tu pedido</legend>
+
+              <label for="nombre">Nombre completo</label>
+              <input id="nombre" name="nombre" type="text" placeholder="Ej.: Ana López" required>
+
+              <label for="correo">Correo electrónico</label>
+              <input id="correo" name="correo" type="email" placeholder="ana@correo.com" required>
+
+              <label for="direccion">Dirección</label>
+              <input id="direccion" name="direccion" type="text" placeholder="Calle, número y ciudad" required>
+
+              <label for="entrega">Fecha de entrega</label>
+              <input id="entrega" name="entrega" type="date">
+
+              <label for="franja">Franja horaria</label>
+              <select id="franja" name="franja">
+                <option>Mañana</option>
+                <option>Tarde</option>
+                <option>Noche</option>
+              </select>
+
+              <div class="checkbox-row">
+                <input id="regalo" name="regalo" type="checkbox">
+                <label for="regalo">Quiero envoltorio para regalo</label>
+              </div>
+
+              <button class="button button-primary" type="submit">Finalizar simulación</button>
+            </fieldset>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt-section">
+      <div class="container split-layout">
+        <article class="info-card">
+          <h2>Política de compra</h2>
+          <p>La simulación muestra un flujo de compra realista: revisión del pedido, formulario y preparación para cerrar la operación.</p>
+        </article>
+        <article class="info-card">
+          <h2>¿Necesitas ayuda?</h2>
+          <p>Si el usuario tuviera dudas, la siguiente página de contacto permitiría resolver incidencias, devoluciones o preguntas frecuentes.</p>
+          <a class="button button-secondary" href="contacto.html">Ir a contacto</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>EcoMarket</h2>
+        <p>Página interior centrada en el carrito, la tabla de compra y el formulario.</p>
+      </div>
+      <div>
+        <p><a href="index.html">Inicio</a> | <a href="catalogo.html">Catálogo</a> | <a href="contacto.html">Contacto</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
